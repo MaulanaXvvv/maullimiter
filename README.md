@@ -1,4 +1,4 @@
-# NetCut-like — Deteksi & Putus Jaringan LAN
+# Maullimiter — Deteksi & Putus Jaringan LAN
 
 Deteksi semua perangkat yang terhubung ke LAN kamu dan putus jaringan mereka (ARP spoofing).
 
